@@ -312,11 +312,9 @@ footer .social-links li a:hover { color: var(--color-gold); border-color: var(--
   transition: border-color 0.25s var(--ease-out), background-color 0.25s var(--ease-out);
 }
 .ribbon__toggle:hover { border-color: var(--color-gold); background: var(--n4); }
-.ribbon__toggle span { width: 10px; height: 12px; border-left: 3px solid var(--text-hi); border-right: 3px solid var(--text-hi); }
-.partner-ribbon.is-paused .ribbon__toggle span {
-  width: 0; height: 0; border: 0; margin-left: 3px;
-  border-top: 6px solid transparent; border-bottom: 6px solid transparent; border-left: 10px solid var(--text-hi);
-}
+.ribbon__toggle i { color: var(--text-hi); font-size: 12px; }
+.ribbon__toggle .fa-play, .partner-ribbon.is-paused .ribbon__toggle .fa-pause { display: none; }
+.partner-ribbon.is-paused .ribbon__toggle .fa-play { display: inline; margin-left: 2px; }
 
 @media (prefers-reduced-motion: reduce) {
   .ribbon { -webkit-mask-image: none; mask-image: none; }
