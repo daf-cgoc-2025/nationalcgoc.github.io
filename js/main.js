@@ -308,3 +308,13 @@
     });
   });
 })();
+
+/* Partner ribbon pause button */
+(function () {
+  var ribbon = document.querySelector(".partner-ribbon");
+  if (!ribbon) return;
+  var button = ribbon.querySelector(".ribbon__toggle");
+  button.addEventListener("click", function () {
+    button.setAttribute("aria-pressed", ribbon.classList.toggle("is-paused"));
+  });
+})();
